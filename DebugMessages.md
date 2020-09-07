@@ -1,4 +1,4 @@
-* Hold down ALT while starting Adium
+* Hold down OPTION while starting Adium
 * Select "Start in Debug Mode" and click "Login"
 * From the Menubar open Adium->Debug-Window
 * Remove/Mask your username and other private information
